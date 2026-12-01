@@ -6,7 +6,7 @@ authors:
 date: "2026-04-02"
 publication_types: ["article"]
 publication:
-  name: "under review"
+  name: "Journal of Public Economics, revise & resubmit"
 abstract: "Develops a statistic for valuing public insurance against idiosyncratic income risk through variance adjustments."
 summary: "A variance-adjustment statistic for valuing public insurance against income risk."
 tags:
@@ -33,4 +33,4 @@ projects: []
 slides: ""
 ---
 
-Submitted. CEPR DP21129. CESifo WP12467.
+Revise and resubmit, Journal of Public Economics. CEPR DP21129. CESifo WP12467.
