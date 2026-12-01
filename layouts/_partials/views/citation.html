@@ -16,7 +16,7 @@
   </span>
 
   {{ if not $pub.is_empty }}
-  <span class="pub-journal"><span class="pub-journal-name">{{- $journal := replaceRE ", revise & resubmit$" "" $pub.display_short -}}
+  <span class="pub-journal"><span class="pub-journal-name">{{- $journal := replaceRE ", revise & resubmit([*]?)$" "$1" $pub.display_short -}}
     {{- if ne $journal $pub.display_short -}}
       {{- $journal | markdownify }}, <mark class="pub-revision-status">revise &amp; resubmit</mark>
     {{- else -}}
