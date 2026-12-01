@@ -3,7 +3,7 @@ title: "The Value of Public Insurance Against Idiosyncratic Income Risk: A Varia
 authors:
   - Chris Busch
   - me
-date: "2026-04-02"
+date: "2026-12-01"
 publication_types: ["article"]
 publication:
   name: "Journal of Public Economics, revise & resubmit"
