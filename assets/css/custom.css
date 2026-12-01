@@ -342,17 +342,12 @@ nav, .navbar-brand, button, input, textarea, select {
 .dark .pub-list-item .pub-journal { color: #9ca3af !important; }
 
 .pub-list-item .pub-revision-status {
-  background-color: #fee2e2;
-  color: #991b1b;
+  background-color: #fef3c7;
+  color: #78350f;
   border-radius: 0.25em;
   padding: 0.06em 0.35em;
   font-size: inherit;
   font-weight: 700;
-}
-
-.dark .pub-list-item .pub-revision-status {
-  background-color: #fef3c7;
-  color: #78350f;
 }
 
 /* Working paper date (no journal) */
